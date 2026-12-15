@@ -1,0 +1,12 @@
+{
+  "name": "qingyuan-fact-check-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "清源网络信息核查智能体：本地、可解释、有证据才判定的事实核查智能体",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run-tests.js",
+    "check:ui": "node tools/ui-check.js"
+  }
+}

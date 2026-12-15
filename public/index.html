@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="清源网络信息核查智能体：有据可查，再下结论。">
+  <title>清源 · 网络信息核查智能体</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#/workbench" aria-label="清源首页">
+      <span class="brand-seal">源</span>
+      <span class="brand-text"><span class="brand-name">清源</span><span class="brand-en">QINGYUAN</span></span>
+    </a>
+    <p class="brand-motto">有据可查，<br>再下结论。</p>
+
+    <nav class="nav" aria-label="主导航">
+      <a class="nav-item active" data-route="workbench" href="#/workbench">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/><path d="M8.5 11.2l1.8 1.8 3.4-3.6"/></svg>
+        <span class="nav-label">核查台</span><span class="nav-en">CHECK</span>
+      </a>
+      <a class="nav-item" data-route="archive" href="#/archive">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/><path d="M8 7h8M8 11h6"/></svg>
+        <span class="nav-label">核实档案</span><span class="nav-en">ARCHIVE</span>
+      </a>
+      <a class="nav-item" data-route="history" href="#/history">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 1.9"/></svg>
+        <span class="nav-label">核查记录</span><span class="nav-en">HISTORY</span>
+      </a>
+      <a class="nav-item" data-route="method" href="#/method">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.1 5.5-5.5 2.1 2.1-5.5z"/></svg>
+        <span class="nav-label">方法与边界</span><span class="nav-en">METHOD</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="engine-card">
+        <div class="engine-status"><span class="dot"></span>本地引擎运行中</div>
+        <div class="engine-stats">
+          <div><strong id="sideKb">—</strong><span>条核实档案</span></div>
+          <div><strong id="sideLatency">—</strong><span>平均响应</span></div>
+        </div>
+      </div>
+      <p class="version">QINGYUAN v1.0<br>课程项目原型 · 本地运行</p>
+    </div>
+  </aside>
+
+  <div class="main-wrap">
+    <header class="topbar">
+      <div class="crumbs"><span id="crumbSection">核查工作台</span><span class="crumb-sep">/</span><span id="crumbSub">实时核查</span></div>
+      <div class="topbar-right">
+        <span class="local-pill"><span class="dot"></span>数据不出本机</span>
+        <span class="topbar-date" id="topbarDate">—</span>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- ============ 核查台 ============ -->
+      <section id="view-workbench" class="view is-active">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span>AI 事实核查智能体 · 工作台</div>
+            <h1>这条信息，<br><em>是真的吗？</em></h1>
+            <p class="hero-desc">粘贴一段网帖、群聊消息或新闻线索。清源会拆出可核查的说法、检索权威证据，并给出<strong>有依据、可解释</strong>的判断。</p>
+          </div>
+          <div class="hero-aside" aria-hidden="true">
+            <div class="hero-stamp"><span>查证</span><span>有据</span></div>
+            <div class="hero-stamp-note">NO EVIDENCE, NO VERDICT.</div>
+          </div>
+        </div>
+
+        <section class="composer" aria-labelledby="composerLabel">
+          <div class="composer-head">
+            <div class="composer-title"><span class="step-no">01</span><span id="composerLabel">输入待核查文本</span></div>
+            <span class="hint">Ctrl / ⌘ + Enter</span>
+          </div>
+          <textarea id="claimInput" maxlength="1200" spellcheck="false" placeholder="把让你拿不准的那句话贴在这里……&#10;例如：隔夜水会致癌，是真的吗？"></textarea>
+          <div class="samples" id="sampleChips"><span class="samples-label">试一试</span></div>
+          <div class="composer-foot">
+            <div class="privacy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>仅在本机核查 · 输入不会上传到第三方</div>
+            <button id="checkBtn" class="btn-primary" type="button"><span class="btn-label">开始核查</span><span class="btn-arrow">→</span></button>
+          </div>
+        </section>
+
+        <div class="pipeline" id="pipeline" aria-hidden="true">
+          <div class="pipe-step" data-step="0"><span class="pipe-no">01</span><span class="pipe-name">抽取声明</span><span class="pipe-sub">抓住真正要核查的那句话</span></div>
+          <div class="pipe-step" data-step="1"><span class="pipe-no">02</span><span class="pipe-name">检索证据</span><span class="pipe-sub">BM25 匹配权威知识库</span></div>
+          <div class="pipe-step" data-step="2"><span class="pipe-no">03</span><span class="pipe-name">比对判定</span><span class="pipe-sub">证据不足就不下结论</span></div>
+          <div class="pipe-step" data-step="3"><span class="pipe-no">04</span><span class="pipe-name">风险研判</span><span class="pipe-sub">识别诱导传播的表述</span></div>
+        </div>
+
+        <div id="checkError" class="inline-error" hidden></div>
+        <section id="resultArea" class="result" aria-live="polite" hidden></section>
+      </section>
+
+      <!-- ============ 核实档案 ============ -->
+      <section id="view-archive" class="view">
+        <div class="page-head archive-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span>EVIDENCE ARCHIVE</div>
+            <h1>核实档案</h1>
+            <p class="page-lead">每一条判断背后，都有一条可追溯的权威依据。这里是清源的本地证据库。</p>
+          </div>
+          <div class="head-stats">
+            <div><strong id="archiveTotal">—</strong><span>条已核实信息</span></div>
+            <div><strong id="archiveSources">—</strong><span>家权威来源</span></div>
+          </div>
+        </div>
+        <div class="archive-toolbar">
+          <div class="searchbox">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+            <input id="archiveSearch" type="search" placeholder="搜索说法、关键词或来源，如：隔夜水、辐射、" autocomplete="off">
+          </div>
+          <div class="filter-chips" id="archiveFilters"></div>
+        </div>
+        <div class="archive-count" id="archiveCount"></div>
+        <div class="archive-grid" id="archiveGrid"></div>
+        <div class="empty-state" id="archiveEmpty" hidden>
+          <div class="empty-mark">∅</div>
+          <p>没有找到匹配的档案。<br>试试更短的关键词，或切换分类。</p>
+        </div>
+      </section>
+
+      <!-- ============ 核查记录 ============ -->
+      <section id="view-history" class="view">
+        <div class="page-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span>CHECK HISTORY</div>
+            <h1>核查记录</h1>
+            <p class="page-lead">每一次核查都会留档，方便回看判断依据，也方便对照同一说法的不同问法。</p>
+          </div>
+          <div class="head-stats"><div><strong id="historyTotal">0</strong><span>条核查记录</span></div></div>
+        </div>
+        <div class="history-toolbar">
+          <span class="subtle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>记录仅保存在本机，不会同步到云端</span>
+          <button id="clearHistory" class="btn-ghost" type="button">清空记录</button>
+        </div>
+        <div id="historyList" class="history-list"></div>
+        <div class="empty-state" id="historyEmpty" hidden>
+          <div class="empty-mark">◌</div>
+          <p>还没有核查记录。<br>去核查台试试第一条信息吧。</p>
+          <a href="#/workbench" class="btn-primary btn-small">去核查 <span class="btn-arrow">→</span></a>
+        </div>
+      </section>
+
+      <!-- ============ 方法与边界 ============ -->
+      <section id="view-method" class="view">
+        <div class="page-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span>METHOD &amp; LIMITS</div>
+            <h1>它是怎么想的？</h1>
+            <p class="page-lead">清源不靠“感觉”判真假。它把一句待核查的话拆开，用检索到的权威证据约束结论；没有足够证据时，宁可不判。</p>
+          </div>
+        </div>
+
+        <div class="method-flow" aria-label="清源核查流程">
+          <div class="flow-node"><span class="flow-no">01</span><strong>待核查文本</strong><small>网帖 / 群聊 / 新闻线索</small></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-node"><span class="flow-no">02</span><strong>声明抽取</strong><small>规则 + 特征打分</small></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-node"><span class="flow-no">03</span><strong>主题分类</strong><small>多项式朴素贝叶斯</small></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-node"><span class="flow-no">04</span><strong>证据检索</strong><small>BM25 · 字段加权</small></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-node key"><span class="flow-no">05</span><strong>证据约束判定</strong><small>覆盖度 + 得分 + 置信度</small></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-node"><span class="flow-no">06</span><strong>核查卡片</strong><small>结论 · 依据 · 风险 · 建议</small></div>
+        </div>
+
+        <div class="method-grid">
+          <article class="method-card wide">
+            <div class="method-kicker">CORE AI</div>
+            <h3>四种核心 AI 技术的组合</h3>
+            <div class="tech-list">
+              <div class="tech-row"><span class="tech-id">T1</span><div><strong>中文文本表示与信息检索</strong><p>把连续中文切成字符二元组（bigram），用 TF‑IDF 计算词项权重，再以 BM25（k₁=1.5，b=0.65）对声明、别名、关键词、解释和证据做字段加权检索。</p></div></div>
+              <div class="tech-row"><span class="tech-id">T2</span><div><strong>朴素贝叶斯主题分类</strong><p>用字符二元组特征并加入通用领域词表先验，训练多项式朴素贝叶斯分类器预测待核查文本的主题，以 6% 的小幅加分辅助排序；只影响排序，不改变证据内容。</p></div></div>
+              <div class="tech-row"><span class="tech-id">T3</span><div><strong>规则推理与风险信号识别</strong><p>用绝对化表达、情绪化煽动、来源模糊、催促行动、模糊权威背书五类词表与权重，识别文本中的传播风险信号。</p></div></div>
+              <div class="tech-row"><span class="tech-id">T4</span><div><strong>证据约束的智能体工作流</strong><p>声明抽取 → 主题分类 → 证据检索 → 置信度判定 → 风险研判 → 生成核查卡片，全流程在本机完成，无外部大模型 API。</p></div></div>
+            </div>
+          </article>
+
+          <article class="method-card">
+            <div class="method-kicker">DECISION RULE</div>
+            <h3>什么时候才给结论？</h3>
+            <p class="method-p">清源只在“找得到、对得上、够确定”时采用最相近证据的结论；否则一律返回“证据不足”。</p>
+            <div class="rule-list">
+              <div class="rule-row"><span>关键词覆盖率</span><b>≥ <span id="ruleCov">0.26</span></b></div>
+              <div class="rule-row"><span>BM25 得分</span><b>≥ <span id="ruleScore">5</span></b></div>
+              <div class="rule-row"><span>证据匹配度</span><b>≥ <span id="ruleConf">55%</span></b></div>
+              <div class="rule-row"><span>与次优冲突</span><b>低于 0.90 时拒答</b></div>
+            </div>
+            <p class="method-note">上列阈值来自 <code>lib/engine.js</code> 的配置，可在代码中调整并在测试报告里复核。</p>
+          </article>
+
+          <article class="method-card">
+            <div class="method-kicker">MEASURED</div>
+            <h3>一次真实运行的成绩单</h3>
+            <div class="metric-grid">
+              <div><strong id="methodKb">—</strong><span>条核实档案</span></div>
+              <div><strong id="methodCv">—</strong><span>主题分类 5 折准确率</span></div>
+              <div><strong id="methodVerdict">—</strong><span>自建测试集判定准确率</span></div>
+              <div><strong id="methodLatency">—</strong><span>平均响应（毫秒）</span></div>
+            </div>
+            <p class="method-note">结果来自 <code>tests/run-tests.js</code> 对 106 条自建开发集的真实运行，用于原型回归与阈值标定，不代表开放域准确率；完整数据与局限见项目报告第 4 章。</p>
+          </article>
+
+          <article class="method-card wide">
+            <div class="method-kicker">BOUNDARIES</div>
+            <h3>它不做什么，也很重要</h3>
+            <div class="limit-grid">
+              <div><strong>不是“万能判官”</strong><p>知识库覆盖范围有限。对知识库之外的说法，清源会明确拒答，需要补充新档案或人工核查。</p></div>
+              <div><strong>不联网抓取实时信息</strong><p>当前版本只使用本地已审核档案与给定来源，不做实时网页搜索，避免抓取到未经核实的内容。</p></div>
+              <div><strong>匹配度不是事实概率</strong><p>“证据匹配度”反映待核查说法与证据的相关程度，不代表“为真的概率”。结论请结合原始来源阅读。</p></div>
+              <div><strong>不替代专业结论</strong><p>医疗、教育、政策等事项，请以主管部门、权威机构的最新正式发布为准。</p></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>

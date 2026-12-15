@@ -1,0 +1,753 @@
+{
+  "meta": {
+    "name": "清源核查测试集",
+    "version": "1.0",
+    "builtAt": "2026-12-15",
+    "note": "原句回归=知识库原句；改写泛化=人工撰写的留出改写；域外拒答=知识库外问题。",
+    "count": 106
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "group": "原句回归（知识库内）",
+      "input": "用微波炉加热食物会产生致癌辐射。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F02",
+      "group": "原句回归（知识库内）",
+      "input": "隔夜水和反复烧开的水亚硝酸盐超标，喝了会致癌。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F03",
+      "group": "原句回归（知识库内）",
+      "input": "手机放在床头充电，辐射会让人得脑癌。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F04",
+      "group": "原句回归（知识库内）",
+      "input": "感冒或流感吃点头孢、阿莫西林等抗生素就能好。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F05",
+      "group": "原句回归（知识库内）",
+      "input": "每天必须喝够8杯水才能排毒。",
+      "expectVerdict": "misleading",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F06",
+      "group": "原句回归（知识库内）",
+      "input": "电子烟无害，还能帮助戒烟。",
+      "expectVerdict": "misleading",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F07",
+      "group": "原句回归（知识库内）",
+      "input": "成年人每天食盐摄入量应不超过5克。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F08",
+      "group": "原句回归（知识库内）",
+      "input": "味精加热到100℃以上会变成致癌的焦谷氨酸钠。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F09",
+      "group": "原句回归（知识库内）",
+      "input": "柿子和螃蟹同吃会中毒，还会在胃里形成结石。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F10",
+      "group": "原句回归（知识库内）",
+      "input": "苹果表面打了蜡，吃了会致癌。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F11",
+      "group": "原句回归（知识库内）",
+      "input": "隔夜菜都会产生大量亚硝酸盐，吃了会致癌。",
+      "expectVerdict": "misleading",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F12",
+      "group": "原句回归（知识库内）",
+      "input": "标着“零添加”的食品一定更安全、更健康。",
+      "expectVerdict": "misleading",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F13",
+      "group": "原句回归（知识库内）",
+      "input": "有机食品比普通食品营养更高，吃了更健康。",
+      "expectVerdict": "misleading",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F14",
+      "group": "原句回归（知识库内）",
+      "input": "做饭时应生熟分开、烧熟煮透，这是预防食物中毒的关键。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F15",
+      "group": "原句回归（知识库内）",
+      "input": "义务教育教改实验区会把学制改短，并取消中考。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F16",
+      "group": "原句回归（知识库内）",
+      "input": "国内高等教育学历学位认证必须缴纳认证服务费才能办理。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F17",
+      "group": "原句回归（知识库内）",
+      "input": "校园欺凌只是同学之间过分的玩笑，不必当真。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F18",
+      "group": "原句回归（知识库内）",
+      "input": "教师可以用罚站、打手心等任何方式体罚学生。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F19",
+      "group": "原句回归（知识库内）",
+      "input": "中小学生原则上不得将个人手机带入校园。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F20",
+      "group": "原句回归（知识库内）",
+      "input": "小学生每天应睡够10小时，初中生9小时，高中生8小时。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F21",
+      "group": "原句回归（知识库内）",
+      "input": "和银行“客服”共享屏幕不会泄露密码，可以放心操作。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F22",
+      "group": "原句回归（知识库内）",
+      "input": "公检法可以网上办案，要求你把钱转入“安全账户”自证清白。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F23",
+      "group": "原句回归（知识库内）",
+      "input": "点赞关注、做任务刷单就能轻松拿到高额返利。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F24",
+      "group": "原句回归（知识库内）",
+      "input": "视频里看到熟人的脸、听到熟人的声音，就可以放心转账。",
+      "expectVerdict": "misleading",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F25",
+      "group": "原句回归（知识库内）",
+      "input": "96110是全国反诈预警劝阻专线，接到来电应及时接听。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F26",
+      "group": "原句回归（知识库内）",
+      "input": "任何人都不得非法出租、出借或出售自己的电话卡、银行卡。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F27",
+      "group": "原句回归（知识库内）",
+      "input": "AI生成的图片、音视频等内容应当依法添加标识。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F28",
+      "group": "原句回归（知识库内）",
+      "input": "社保断缴超过三个月，之前缴的钱和医保账户余额都会清零。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F29",
+      "group": "原句回归（知识库内）",
+      "input": "医保卡或医保码可以借给家人用来挂号、看病、买药。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F30",
+      "group": "原句回归（知识库内）",
+      "input": "住宅建设用地使用权70年到期后，房子会被国家无偿收回。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F31",
+      "group": "原句回归（知识库内）",
+      "input": "现在婚姻登记可以全国通办，不必再回一方户籍地办理。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F32",
+      "group": "原句回归（知识库内）",
+      "input": "个人养老金领取时，本金和投资收益都要按3%单独缴纳个税。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F33",
+      "group": "原句回归（知识库内）",
+      "input": "代替他人处理交通违法记分牟利属于买分卖分，会被依法严查。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F34",
+      "group": "原句回归（知识库内）",
+      "input": "重庆万州公交坠江是女司机逆行造成的。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F35",
+      "group": "原句回归（知识库内）",
+      "input": "贵州“村超”被中国足协叫停，已经办不下去了。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F36",
+      "group": "原句回归（知识库内）",
+      "input": "上海将取消中考，初中毕业生可以直接升入高中。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F37",
+      "group": "原句回归（知识库内）",
+      "input": "花一笔钱找中介就能“免摇号”直接获得北京蓝牌指标。",
+      "expectVerdict": "refuted",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F38",
+      "group": "原句回归（知识库内）",
+      "input": "地震时躲在桌旁、墙角的“生命三角”里更安全。",
+      "expectVerdict": "misleading",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F39",
+      "group": "原句回归（知识库内）",
+      "input": "中暑昏迷后，赶紧掐人中、灌藿香正气水就能救醒。",
+      "expectVerdict": "misleading",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "F40",
+      "group": "原句回归（知识库内）",
+      "input": "溺水后应尽早进行心肺复苏，不应先倒挂控水。",
+      "expectVerdict": "supported",
+      "note": "知识库声明原句，验证检索与判定链路"
+    },
+    {
+      "id": "P01",
+      "group": "改写泛化（留出集）",
+      "input": "微波炉加热食物会有辐射残留，吃了可能得癌。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P02",
+      "group": "改写泛化（留出集）",
+      "input": "隔夜水放一晚，亚硝酸盐就超标，长期喝容易致癌。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P03",
+      "group": "改写泛化（留出集）",
+      "input": "手机充电时放在枕头边，辐射会让人得脑瘤。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P04",
+      "group": "改写泛化（留出集）",
+      "input": "感冒发烧吃点头孢或者阿莫西林就能治好。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P05",
+      "group": "改写泛化（留出集）",
+      "input": "一天不喝满八杯水，身体里的毒素就排不出去。",
+      "expectVerdict": "misleading",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P06",
+      "group": "改写泛化（留出集）",
+      "input": "电子烟没有危害，还能用来帮助戒烟。",
+      "expectVerdict": "misleading",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P07",
+      "group": "改写泛化（留出集）",
+      "input": "健康成年人每天吃的盐最好不要超过5克。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P08",
+      "group": "改写泛化（留出集）",
+      "input": "味精加热到100度以上会生成致癌的焦谷氨酸钠。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P09",
+      "group": "改写泛化（留出集）",
+      "input": "柿子和螃蟹一起吃会中毒，还会在胃里长结石。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P10",
+      "group": "改写泛化（留出集）",
+      "input": "苹果表面有蜡，连皮吃下去会致癌。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P11",
+      "group": "改写泛化（留出集）",
+      "input": "隔夜菜会产生很多亚硝酸盐，吃了会致癌。",
+      "expectVerdict": "misleading",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P12",
+      "group": "改写泛化（留出集）",
+      "input": "包装上写着零添加的食品，肯定更安全也更健康。",
+      "expectVerdict": "misleading",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P13",
+      "group": "改写泛化（留出集）",
+      "input": "有机蔬菜比普通蔬菜营养更高，吃了更健康。",
+      "expectVerdict": "misleading",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P14",
+      "group": "改写泛化（留出集）",
+      "input": "预防食物中毒，做饭时要把生熟食材分开并烧熟煮透。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P15",
+      "group": "改写泛化（留出集）",
+      "input": "义务教育教改实验区要缩短学制，还会取消中考。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P16",
+      "group": "改写泛化（留出集）",
+      "input": "办理高等教育学历学位认证，必须先交认证服务费。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P17",
+      "group": "改写泛化（留出集）",
+      "input": "校园欺凌只是同学之间的玩笑，用不着当真。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P18",
+      "group": "改写泛化（留出集）",
+      "input": "老师可以罚站、打手心，用任何方式体罚学生。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P19",
+      "group": "改写泛化（留出集）",
+      "input": "中小学生原则上不能把个人手机带进校园。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P20",
+      "group": "改写泛化（留出集）",
+      "input": "小学生每天要睡10小时，初中生9小时，高中生8小时。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P21",
+      "group": "改写泛化（留出集）",
+      "input": "和银行客服共享屏幕不会泄露密码，可以放心操作。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P22",
+      "group": "改写泛化（留出集）",
+      "input": "公检法机关可以网上办案，让你把钱转到安全账户自证清白。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P23",
+      "group": "改写泛化（留出集）",
+      "input": "给视频点赞关注、做任务刷单，就能拿到高额返利。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P24",
+      "group": "改写泛化（留出集）",
+      "input": "视频里是熟人的脸和声音，就可以放心转账，不必再核实。",
+      "expectVerdict": "misleading",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P25",
+      "group": "改写泛化（留出集）",
+      "input": "接到96110来电要及时接听，它是全国反诈预警劝阻专线。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P26",
+      "group": "改写泛化（留出集）",
+      "input": "电话卡和银行卡不得非法出租、出借或者出售。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P27",
+      "group": "改写泛化（留出集）",
+      "input": "AI生成的图片、音视频，应当依法加上标识。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P28",
+      "group": "改写泛化（留出集）",
+      "input": "社保断缴超过三个月，之前缴的钱和医保账户余额都会清零。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P29",
+      "group": "改写泛化（留出集）",
+      "input": "医保卡和医保码可以借给家人挂号、看病、买药。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P30",
+      "group": "改写泛化（留出集）",
+      "input": "住宅建设用地70年产权到期，房子会被国家无偿收走。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P31",
+      "group": "改写泛化（留出集）",
+      "input": "婚姻登记已经全国通办，不用再回户籍地办理。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P32",
+      "group": "改写泛化（留出集）",
+      "input": "个人养老金领取时，本金和投资收益都要按3%单独缴纳个税。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P33",
+      "group": "改写泛化（留出集）",
+      "input": "花钱替别人处理交通违法记分牟利，属于买分卖分，会被依法严查。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P34",
+      "group": "改写泛化（留出集）",
+      "input": "重庆万州公交坠江，是女司机逆行造成的。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P35",
+      "group": "改写泛化（留出集）",
+      "input": "贵州村超已经被中国足协叫停，办不下去了。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P36",
+      "group": "改写泛化（留出集）",
+      "input": "上海将取消中考，初中生毕业后可以直接升入高中。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P37",
+      "group": "改写泛化（留出集）",
+      "input": "花钱找中介就能免摇号，直接获得北京蓝牌指标。",
+      "expectVerdict": "refuted",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P38",
+      "group": "改写泛化（留出集）",
+      "input": "地震时躲在生命三角里，比伏地遮挡更安全。",
+      "expectVerdict": "misleading",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P39",
+      "group": "改写泛化（留出集）",
+      "input": "中暑昏迷后，掐人中、灌藿香正气水就能救醒。",
+      "expectVerdict": "misleading",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "P40",
+      "group": "改写泛化（留出集）",
+      "input": "溺水后要尽早做心肺复苏，不应该先倒挂控水。",
+      "expectVerdict": "supported",
+      "note": "人工改写的留出表述，不在声明/别名/关键词中收录"
+    },
+    {
+      "id": "W01",
+      "group": "包装鲁棒性",
+      "input": "请问一下，网上说微波炉加热食物会产生致癌辐射，这是真的吗？",
+      "expectVerdict": "refuted",
+      "note": "带口语、求证前缀或标点噪声"
+    },
+    {
+      "id": "W02",
+      "group": "包装鲁棒性",
+      "input": "朋友圈看到：每天必须喝够8杯水才能排毒，是真的假的？",
+      "expectVerdict": "misleading",
+      "note": "带口语、求证前缀或标点噪声"
+    },
+    {
+      "id": "W03",
+      "group": "包装鲁棒性",
+      "input": "听说感冒或流感吃点头孢、阿莫西林等抗生素就能好，对吗？",
+      "expectVerdict": "refuted",
+      "note": "带口语、求证前缀或标点噪声"
+    },
+    {
+      "id": "W04",
+      "group": "包装鲁棒性",
+      "input": "【求证】手机放在床头充电，辐射会让人得脑癌？",
+      "expectVerdict": "refuted",
+      "note": "带口语、求证前缀或标点噪声"
+    },
+    {
+      "id": "W05",
+      "group": "包装鲁棒性",
+      "input": "帮我核查：中小学生原则上不得将个人手机带入校园。",
+      "expectVerdict": "supported",
+      "note": "带口语、求证前缀或标点噪声"
+    },
+    {
+      "id": "W06",
+      "group": "包装鲁棒性",
+      "input": "网上传言，社保断缴超过三个月，之前缴的钱和医保账户余额都会清零。这是真的吗？",
+      "expectVerdict": "refuted",
+      "note": "带口语、求证前缀或标点噪声"
+    },
+    {
+      "id": "W07",
+      "group": "包装鲁棒性",
+      "input": "有人跟我说，个人养老金领取时，本金和投资收益都要按3%单独缴纳个税，是否属实？",
+      "expectVerdict": "supported",
+      "note": "带口语、求证前缀或标点噪声"
+    },
+    {
+      "id": "W08",
+      "group": "包装鲁棒性",
+      "input": "最近看到一条消息说，花一笔钱找中介就能“免摇号”直接获得北京蓝牌指标，是真的吗？",
+      "expectVerdict": "refuted",
+      "note": "带口语、求证前缀或标点噪声"
+    },
+    {
+      "id": "O01",
+      "group": "域外拒答",
+      "input": "请帮我写一段庆祝元旦的晚会主持词。",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O02",
+      "group": "域外拒答",
+      "input": "今年冬天广东会下大雪吗？",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O03",
+      "group": "域外拒答",
+      "input": "每周吃三次牛肉能让人长高十厘米吗？",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O04",
+      "group": "域外拒答",
+      "input": "这家公司的股票下个月会涨到30元吗？",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O05",
+      "group": "域外拒答",
+      "input": "量子波动速读能让孩子一分钟读完一本书吗？",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O06",
+      "group": "域外拒答",
+      "input": "咖啡灌肠可以排出肝脏毒素吗？",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O07",
+      "group": "域外拒答",
+      "input": "在房间里打伞会长不高，这是真的吗？",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O08",
+      "group": "域外拒答",
+      "input": "用铁锅炒菜能补铁，预防缺铁性贫血，对吗？",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O09",
+      "group": "域外拒答",
+      "input": "明天股市一定会大涨，现在应该满仓买入吗？",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O10",
+      "group": "域外拒答",
+      "input": "人类的大脑其实只开发了10%吗？",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O11",
+      "group": "域外拒答",
+      "input": "请把这句话翻译成英文：清源智能体。",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "O12",
+      "group": "域外拒答",
+      "input": "长城有多长？",
+      "expectVerdict": "insufficient",
+      "note": "知识库没有对应权威证据，应不判定"
+    },
+    {
+      "id": "E01",
+      "group": "输入校验",
+      "input": "",
+      "expectError": "EMPTY_INPUT",
+      "note": "非法/空输入应被拦截"
+    },
+    {
+      "id": "E02",
+      "group": "输入校验",
+      "input": "   \n\t ",
+      "expectError": "EMPTY_INPUT",
+      "note": "非法/空输入应被拦截"
+    },
+    {
+      "id": "E03",
+      "group": "输入校验",
+      "input": "？！……",
+      "expectError": "NO_CLAIM",
+      "note": "非法/空输入应被拦截"
+    },
+    {
+      "id": "E04",
+      "group": "输入校验",
+      "input": "你好",
+      "expectError": "NO_CLAIM",
+      "note": "非法/空输入应被拦截"
+    },
+    {
+      "id": "E05",
+      "group": "输入校验",
+      "input": "啊",
+      "expectError": "NO_CLAIM",
+      "note": "非法/空输入应被拦截"
+    },
+    {
+      "id": "E06",
+      "group": "输入校验",
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expectError": "INPUT_TOO_LONG",
+      "note": "非法/空输入应被拦截"
+    }
+  ]
+}

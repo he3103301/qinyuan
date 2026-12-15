@@ -1,0 +1,9 @@
+data/history.json
+node_modules/
+build/
+tools/.chrome-profile/
+tools/.chrome-demo-profile/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

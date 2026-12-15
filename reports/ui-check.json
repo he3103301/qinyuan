@@ -1,0 +1,116 @@
+{
+  "generatedAt": "2026-12-15T06:14:35.124Z",
+  "base": "http://127.0.0.1:4173",
+  "checks": [
+    {
+      "name": "工作台初始渲染",
+      "pass": true,
+      "detail": "示例条数 4"
+    },
+    {
+      "name": "侧栏知识库统计已加载",
+      "pass": true,
+      "detail": "40"
+    },
+    {
+      "name": "示例一键核查返回结论",
+      "pass": true,
+      "detail": "结论印章: 不实 / #QMXOB3N1LE1C3"
+    },
+    {
+      "name": "证据卡片带有来源链接",
+      "pass": true,
+      "detail": "链接数 2"
+    },
+    {
+      "name": "仅展示高相关证据",
+      "pass": true,
+      "detail": "证据覆盖度: 100, 50%"
+    },
+    {
+      "name": "复制核查卡片成功并给出反馈",
+      "pass": true,
+      "detail": "核查卡片已复制，可直接粘贴到文档或群聊中。"
+    },
+    {
+      "name": "空输入被拦截并给出提示",
+      "pass": true,
+      "detail": "请先输入一段需要核查的文本，例如“隔夜水会致癌，是真的吗？”。"
+    },
+    {
+      "name": "域外问题返回证据不足/拒答",
+      "pass": true,
+      "detail": "结论: 证据不足"
+    },
+    {
+      "name": "档案关键词搜索生效",
+      "pass": true,
+      "detail": "全部 40 → 搜索“用微波炉加热” 4"
+    },
+    {
+      "name": "不实筛选只保留不实档案",
+      "pass": true,
+      "detail": "标签: 不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,不实,"
+    },
+    {
+      "name": "档案“核查相似说法”跳转并复核",
+      "pass": true,
+      "detail": "待核查说法: 用微波炉加热食物会产生致癌辐射"
+    },
+    {
+      "name": "历史记录已累加",
+      "pass": true,
+      "detail": "记录数 3"
+    },
+    {
+      "name": "历史记录可回看原结果",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "方法页显示交叉验证准确率",
+      "pass": true,
+      "detail": "90.0%"
+    },
+    {
+      "name": "390px 移动端工作台可见",
+      "pass": true,
+      "detail": "输入框宽度 296"
+    }
+  ],
+  "consoleErrors": [],
+  "shots": [
+    {
+      "file": "reports/screenshots/01-workbench-empty.png",
+      "bytes": 223544
+    },
+    {
+      "file": "reports/screenshots/02-workbench-result.png",
+      "bytes": 488613
+    },
+    {
+      "file": "reports/screenshots/03-workbench-insufficient.png",
+      "bytes": 569550
+    },
+    {
+      "file": "reports/screenshots/04-archive-all.png",
+      "bytes": 716449
+    },
+    {
+      "file": "reports/screenshots/05-archive-filter.png",
+      "bytes": 330018
+    },
+    {
+      "file": "reports/screenshots/06-history.png",
+      "bytes": 182776
+    },
+    {
+      "file": "reports/screenshots/07-method.png",
+      "bytes": 379806
+    },
+    {
+      "file": "reports/screenshots/08-mobile-workbench.png",
+      "bytes": 185190
+    }
+  ]
+}
